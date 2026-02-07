@@ -1,11 +1,142 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>catch img</title>
+  <meta name="description" content="記憶に残るImageを掴む。catch img の公式サイト。" />
+  <style>
+    :root { --bg:#0b0f14; --card:#111826; --text:#e6edf3; --muted:#9aa4b2; --line:#223044; --accent:#5eead4; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans JP", sans-serif; background:var(--bg); color:var(--text); }
+    a { color:inherit; text-decoration:none; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
+    header { display:flex; align-items:center; justify-content:space-between; padding: 14px 0; }
+    .logo { font-weight:800; letter-spacing:.5px; }
+    .logo span { color: var(--accent); }
+    nav a { margin-left: 14px; color: var(--muted); }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 56px 0 24px; }
+    .badge { display:inline-block; border:1px solid var(--line); color:var(--muted); padding:8px 12px; border-radius:999px; font-size: 13px; }
+    h1 { margin: 14px 0 10px; font-size: 44px; line-height: 1.1; }
+    .lead { color: var(--muted); font-size: 18px; max-width: 720px; }
+    .cta { margin-top: 18px; display:flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display:inline-block; padding: 12px 16px; border-radius: 12px; border:1px solid var(--line); }
+    .btn.primary { background: var(--accent); color:#062a25; border-color: transparent; font-weight: 700; }
+    .btn:hover { transform: translateY(-1px); }
+    .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 26px 0 10px; }
+    .card { background: var(--card); border:1px solid var(--line); border-radius: 16px; padding: 16px; }
+    .card h3 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6; }
+    section { padding: 34px 0; border-top: 1px solid var(--line); }
+    .sec-title { font-size: 20px; margin: 0 0 8px; }
+    .sec-desc { margin: 0 0 14px; color: var(--muted); }
+    .list { display:grid; gap: 10px; }
+    .item { display:flex; gap: 10px; padding: 12px; border:1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.02); }
+    .dot { width: 10px; height: 10px; margin-top: 6px; border-radius: 50%; background: var(--accent); flex: 0 0 auto; }
+    footer { padding: 24px 0; color: var(--muted); font-size: 13px; }
+    .small { color: var(--muted); font-size: 13px; }
+    @media (max-width: 860px) {
+      h1 { font-size: 36px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>Catch the image.</h1>
-  <p>Images people remember.</p>
+  <div class="wrap">
+    <header>
+      <div class="logo">catch <span>img</span></div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#works">Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="badge">We catch images people remember.</div>
+      <h1>記憶に残るImageを掴む。</h1>
+      <p class="lead">
+        映像・画像・言葉・データ。人の頭の中に残る「印象」を設計し、ブランドの価値を上げます。
+        小さく速く作り、検証して、磨き上げます。
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">相談する</a>
+        <a class="btn" href="#services">できることを見る</a>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>印象設計</h3>
+          <p>「何が残るか」を言語化し、ビジュアルの判断基準を作ります。</p>
+        </div>
+        <div class="card">
+          <h3>制作</h3>
+          <p>LP / バナー / 画像・動画の基礎設計。まずは1ページから。</p>
+        </div>
+        <div class="card">
+          <h3>検証</h3>
+          <p>数字で評価し、改善サイクルを回します（広告・分析とも相性◎）。</p>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2 class="sec-title">About</h2>
+      <p class="sec-desc">
+        catch img は「Imageを掴む」ための小さな制作・実装チームです。
+        直感だけで決めず、言葉と数式で判断基準を作り、再現性のあるクリエイティブへ。
+      </p>
+      <div class="list">
+        <div class="item"><div class="dot"></div><div>強い一言（コピー）→ 構成 → ビジュアルの順で固めます。</div></div>
+        <div class="item"><div class="dot"></div><div>小さく作って公開し、反応を見て改善します。</div></div>
+        <div class="item"><div class="dot"></div><div>必要ならPython/データで制作と検証を自動化します。</div></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2 class="sec-title">Services</h2>
+      <p class="sec-desc">提供できること（まずはこの3つで十分です）。</p>
+      <div class="list">
+        <div class="item"><div class="dot"></div><div><b>LP（1ページ）制作</b><div class="small">構成・コピー・基本デザイン・公開まで</div></div></div>
+        <div class="item"><div class="dot"></div><div><b>バナー / 画像の印象設計</b><div class="small">残る要素を抽出し、勝ちパターンを作る</div></div></div>
+        <div class="item"><div class="dot"></div><div><b>広告・分析の改善</b><div class="small">数字で判断→改善ループ（あなたの強み）</div></div></div>
+      </div>
+    </section>
+
+    <section id="works">
+      <h2 class="sec-title">Works</h2>
+      <p class="sec-desc">
+        ここは後から埋めればOKです。今は「準備中」でも信頼は落ちません。
+      </p>
+      <div class="card">
+        <h3>Coming soon</h3>
+        <p>実績が整い次第、公開します。</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="sec-title">Contact</h2>
+      <p class="sec-desc">連絡先だけ先に作っておくと、ホームページとして成立します。</p>
+      <div class="card">
+        <p style="margin:0 0 10px;">メールで相談：</p>
+        <p style="margin:0;"><b>your@email.com</b>（ここを自分のアドレスに変更）</p>
+        <p class="small" style="margin-top:10px;">※ Googleフォーム等に差し替えてもOK</p>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> catch img. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
+
+
+
