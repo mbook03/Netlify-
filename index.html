@@ -120,11 +120,22 @@
     <section id="contact">
       <h2 class="sec-title">Contact</h2>
       <p class="sec-desc">連絡先だけ先に作っておくと、ホームページとして成立します。</p>
-      <div class="card">
-        <p style="margin:0 0 10px;">メールで相談：</p>
-        <p style="margin:0;"><b>your@email.com</b>（ここを自分のアドレスに変更）</p>
-        <p class="small" style="margin-top:10px;">※ Googleフォーム等に差し替えてもOK</p>
-      </div>
+  　<div class="card">
+  　<form name="contact" method="POST" data-netlify="true">
+    <input type="hidden" name="gclid" id="gclid_field" value="">
+    <div style="margin-bottom: 10px;">
+      <input type="text" name="name" placeholder="お名前" required style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--text);">
+    </div>
+    <div style="margin-bottom: 10px;">
+      <input type="email" name="email" placeholder="メールアドレス" required style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--text);">
+    </div>
+    <div style="margin-bottom: 10px;">
+      <textarea name="message" placeholder="ご相談内容" required style="width:100%; padding:10px; border-radius:8px; border:1px solid var(--line); background:var(--bg); color:var(--text); height:100px;"></textarea>
+    </div>
+    <button type="submit" class="btn primary" style="width:100%; cursor:pointer;">相談を送信する</button>
+  </form>
+</div>
+      
     </section>
 
     <footer>
@@ -137,6 +148,21 @@
   </script>
 </body>
 </html>
+<script>
+  // 年号表示
+  document.getElementById("y").textContent = new Date().getFullYear();
 
+  // GCLID捕獲スクリプト
+  (function() {
+    var urlParams = new URLSearchParams(window.location.search);
+    var gclid = urlParams.get('gclid');
+    if (gclid) { localStorage.setItem('google_gclid', gclid); }
+    window.onload = function() {
+      var savedGclid = localStorage.getItem('google_gclid');
+      var field = document.getElementById('gclid_field');
+      if (savedGclid && field) { field.value = savedGclid; }
+    };
+  })();
+</script>
 
 
